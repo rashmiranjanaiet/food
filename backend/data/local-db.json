@@ -1,0 +1,266 @@
+{
+  "users": [
+    {
+      "_id": "b2580005-bd62-426e-a6b3-6c00669e0f25",
+      "name": "Demo Owner",
+      "email": "owner451749021@menuqr.local",
+      "phone": "9938209630",
+      "role": "owner",
+      "restaurants": [
+        "bb9ea919-0f9b-4604-bfd4-2f9f7a92ccea"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T13:18:13.945Z",
+      "updatedAt": "2026-05-17T13:18:14.234Z",
+      "passwordHash": "$2a$10$GL94GsexyzRj9GW47uIGaOWmT3kTeevf3lEOuiTJNsLKmvIoxz2pq"
+    },
+    {
+      "_id": "ece8d7d3-e025-4a84-b963-85218023ee6f",
+      "name": "rashmi",
+      "email": "rashmiranjanabc241947@gmail.com",
+      "phone": "9938209630",
+      "role": "owner",
+      "restaurants": [
+        "00e7e338-1e7d-4eaa-8621-b4ae12a37284"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T13:20:03.179Z",
+      "updatedAt": "2026-05-17T13:21:29.508Z",
+      "passwordHash": "$2a$10$BvvxRZjsmozDjnZbx6YIQOMpW6ffqk9JQnSam/5tCekTtwgVv63Hi"
+    },
+    {
+      "_id": "08cb55c1-1a8c-42cf-a287-23de7ca60f3d",
+      "name": "Welcome Owner",
+      "email": "welcome480725069@menuqr.local",
+      "phone": "9938209630",
+      "role": "owner",
+      "restaurants": [
+        "54c44436-adf7-488f-a501-b2336abd39d0"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T23:45:53.180Z",
+      "updatedAt": "2026-05-17T23:45:53.435Z",
+      "passwordHash": "$2a$10$M7JLLVNsPp58.OnajcyzXOAKCPky/7SFdC/8E1u9tc49HVWlI2INO"
+    },
+    {
+      "_id": "01e7b491-7b18-4cba-a84d-1916704d2220",
+      "name": "Welcome Owner",
+      "email": "welcome1013010746@menuqr.local",
+      "phone": "9938209630",
+      "role": "owner",
+      "restaurants": [
+        "a33e7311-0935-4303-b0b6-1f10c8405d16"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T23:46:31.557Z",
+      "updatedAt": "2026-05-17T23:46:31.807Z",
+      "passwordHash": "$2a$10$Fs2V73czajHUEetJJ0cGPOmvH8d9al9wv4bPC//yjiJyFLLG10/LG"
+    }
+  ],
+  "restaurants": [
+    {
+      "_id": "bb9ea919-0f9b-4604-bfd4-2f9f7a92ccea",
+      "owner": "b2580005-bd62-426e-a6b3-6c00669e0f25",
+      "name": "Demo Cafe",
+      "description": "",
+      "address": "Main Road",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": "751001",
+      "phone": "9938209630",
+      "whatsapp": "9938209630",
+      "cuisines": [
+        "Cafe",
+        "Indian"
+      ],
+      "categories": [],
+      "rating": 0,
+      "totalOrders": 0,
+      "totalRevenue": 0,
+      "subscriptionPlan": "free",
+      "isActive": true,
+      "createdAt": "2026-05-17T13:18:14.147Z",
+      "updatedAt": "2026-05-17T13:18:14.299Z",
+      "qrCode": "data:image/png;base64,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"
+    },
+    {
+      "_id": "00e7e338-1e7d-4eaa-8621-b4ae12a37284",
+      "owner": "ece8d7d3-e025-4a84-b963-85218023ee6f",
+      "name": "vhy",
+      "description": "knjk",
+      "address": "jkhh",
+      "city": "mnm",
+      "state": "km",
+      "pincode": "778",
+      "phone": "777",
+      "whatsapp": "nmkn",
+      "cuisines": [
+        "Indian",
+        "Cafe"
+      ],
+      "categories": [],
+      "rating": 0,
+      "totalOrders": 0,
+      "totalRevenue": 0,
+      "subscriptionPlan": "free",
+      "isActive": true,
+      "createdAt": "2026-05-17T13:21:29.362Z",
+      "updatedAt": "2026-05-17T23:48:43.754Z",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAAklEQVR4AewaftIAABPFSURBVO3BQa5luRIcwYjE2/+WXT3SlBRAnH+z5GblP5EkSatNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03l8eahslQF5pmxtAXmmbEyBfapuvAXmhbV4BcqNtXgFy0jZbAXmlbb4E5GttcwLkRtsoAfLCRJIkrTeRJEnrTSRJ0noTSZK03kSSJK03kSRJ600kSdJ6E0mStN5EkiSt95f/ASBbtc2XgLzSNl9qm1eAfK1tToCcALnRNq8AOWmbG21zAuRLbXMDyCtt82va5l8HZKu2+dJEkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03l9+VNt8DciX2uYEyNeAvADka21zAuQGkK3a5gTIjbZ5pW1OgLzSNidAvgbkhba5AeSkbbZqm68B+TUTSZK03kSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeX/RPaBvdaZtXgJy0zSttcwPIl9rmFwF5BchJ29xomxeAfA2IftNEkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03l/0PwPkpG1eAXKjbb4E5KRtvgZkq7b5EpAbbXPSNidAXmmbV4B8qW1uADkBot0mkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9SaSJGm9v/woIHqrbV4B8iUgN9rmS21zAuRG25wA+VrbvALkpG1eaZsTIK+0zZeA3GibEyBbAVEykSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrfeX/4G2UdI2J0ButM0JkBtt80Lb3ABy0jY3gJy0zb+ubU6AfK1tToCctM0NICdtcwPIK0BO2uYXtc0JkFfaRncmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9cp/ov8vtM0vAvJK23wJyEnbvALka21zAuRG23wJyFZt84uA6DdNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK03kSRJ600kSdJ6f1mubV4BctI2rwDZCshJ23wNyEnbvNI2J0ButM1J2/yittmqbW4AeaVtXgByo21OgPzr2uYVIL9mIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWq/8J4+0zQ0gJ23zCpB/XducALnRNi8AudE2rwB5pW1OgJy0zQ0gr7TNCZAbbfMKkJO2OQHyi9rmFSCvtM0JkBtt82uAvNI2XwPywkSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrfeXHwXkRtuctM0NICdt8wqQk7bZqm1eAXKjbb7UNidAbrTNCRAlbXMDyEnb3ADyCpCTtjkB8krb3ADyStu80DY3gLwC5NdMJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK03kSRJ6/3lR7XNK0ButM0JkJO2eQXIjbZ5BchJ25wAudE2J23zCpAvtc0NIK8A+RKQX9Q2J0C2apsbQF5pmxMgrwD5RW1zAuRLE0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK0XvlPHmmbV4DcaJtXgJy0zStATtrmFwH5Utu8AuQXtc0JkBttcwLklbZ5BciX2uYGkF/TNjeAnLTNDSAnbXMDyEnbnAB5pW1uADlpmxtAXphIkqT1JpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWm8iSZLWK//JD2qbG0C2apsTIF9rmy8B+Ze1zQ0gJ23zi4C80javADlpmxtATtrmBpAvtc0JkFfa5hUgJ23zCpCtJpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWm8iSZLWm0iSpPX+ov+rbV4A8q8DctI2N9rmS0ButM0JkBMgrwC50TYnQF5pmxtAXgByo21eaZsvtc0JkBtAvgTkRtuctM0JkBtt80rbnAD50kSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrfeXh9rmBpBfBOSFtnmlbf51QLZqmxMgr7TNvw7Il4B8rW1eaJuvATlpm18E5KRttppIkqT1JpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWm8iSZLW+8tybXMC5Ebb/BogN9rmBMgrbfNK27wC5EtAXmmbEyA32uakbW4AOQFyo22+BOSVtnkFyEnbnAB5pW1utM0rQF5om68BOWmbG0BemEiSpPUmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9f7yEJCvATlpmxtAXmibG0BO2uYGkK2AvNI2rwA5aZsTIDeAnLTNK0BeaZsvAbnRNq8AeaVtToB8CciNtjkBcqNtToC8AuRLQL40kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrVf+k0fa5gaQrdrmS0ButM0rQH5N27wC5EbbfAnISdvcAPJK23wJyEnbbAbkpG1OgNxomxMgX2ubF4DcaJtXgJy0zQ0gL0wkSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0np/eQjIjbbZCshJ27zSNjeAfKltToDcaJsvtc0NIC+0zdfa5hcB+TVA/nVAtgLyJSA32uYEyJcmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9f7yUNvcAHLSNjeAfKlt/nVtcwLkFSCvtM0JkH8dkJO2uQFkKyAnbXMDyEnbvALklbb5EpBfBORfNpEkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK33l4eAvALka21zAuSkbX5R23ypbW4AeQXISdvcAHLSNidAbrTNl4C80javADkBcqNtToDcaJtf0zZK2uYGkJO2uQHk10wkSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0np/Wa5tvtQ2StrmlbY5AXKjbX5N23ytbb4E5EbbvNA2mwF5AcjX2uakbV5pm63a5gaQFyaSJGm9iSRJWm8iSZLWm0iSpPUmkiRpvYkkSVpvIkmS1ptIkqT1/vI/0DYnQL4G5EttsxWQV9pGd4B8rW2+1DYnQG60je60zStAvtQ2N9rmlbY5AfKliSRJWm8iSZLWm0iSpPUmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJEla7y8Ptc0NIFu1zQmQr7XNCZBX2uYXAXmlbU6AnLTN19rmBMgvAnLSNq+0zS9qm39d25wAeQXIK23zayaSJGm9iSRJWm8iSZLWm0iSpPUmkiRpvYkkSVpvIkmS1ptIkqT1/vI/0DavADlpm1eAfAnIK23zi4C80jYnQG4A2QrIl9rmBpCTtnkFyEnbvAJkKyA32uYVIF9qmxMgr7TNDSAvTCRJ0noTSZK03kSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSeuU/+Vjb6A6QG21zAuSVtnkFyCtt8wqQk7bRPSAnbfMlIFu1je4BeaVtToB8aSJJktabSJKk9SaSJGm9iSRJWm8iSZLWm0iSpPUmkiRpvYkkSVqv/Cf/uLZ5BciX2uYGkJO2eQXIK23zi4CctM2XgNxomxMgr7TNl4DcaJtXgJy0zQ0gL7TNDSCvtM0rQE7a5ktAtppIkqT1JpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWm8iSZLWm0iSpPXKf/JI27wC5EbbnAC50TYvALnRNq8AeaVtToD8orZ5BciX2uYVIF9qmxtAfk3bvALklbY5AfJK2/zrgJy0zdeAvDCRJEnrTSRJ0noTSZK03kSSJK03kSRJ600kSdJ6E0mStN5EkiSt95f/ASAnbfOLgChpm18E5KRtXmmbV4CctM2NtjkBslXbfA3ISdvcAHIC5KRtfhGQX9Q2rwA5aZsvTSRJ0noTSZK03kSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSeuV/+SRtnkFyCtto3tATtrmBMgrbfMKkBtt8yUgJ21zA8hJ29wA8krbvADkRtt8CciX2uZrQE7a5ktAbrTNCZCtJpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWm8iSZLWm0iSpPUmkiRpvb/o/wmQk7a5AeSkbV4BcqNtToC80jYnQLYC8ouA3GibEyA3gLzQNl8D8krbvADkRtu80javAHmhbZRMJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK03kSRJ65X/5GNt84uAnLTNK0BO2uYGkJO2uQHkpG1OgLzSNq8AeaVtToDcaBu9BeSkbW4AeaVttgJy0javADlpmxtATtrmBpCTtrkB5IWJJElabyJJktabSJKk9SaSJGm9iSRJWm8iSZLWm0iSpPUmkiRpvYkkSVrvLz8KyI22OQHyCpBX2uYEyNfa5gTISdvcAPIKkFfa5oW2uQHklbY5AfK1tvk1QF5pm62A3GibV4CctM0rbfMvm0iSpPUmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktb7y/8AkJO2uQHkpG2+BOSVtvkakJO2+RKQG21zAuQVIP+6tjkBcgPIl9rmBIiSttkKyI22+ZdNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK03kSRJ600kSdJ6f3mobV4BcqNtvgTkpG1uADlpmxtAfg2QV9rmBpBXgLzQNjeAfKltbgA5aZsbQF5omxtATtrmBpBXgJy0zStATtrmFSCvAPlFbXMC5EsTSZK03kSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSeuU/eaRtXgFyo21OgNxomy8BOWmbV4D8orb5RUC2apsTIF9rmxMgr7TNK0BeaZsvATlpm62AvNI2XwPywkSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrRe+U9+UNu8AuRLbXMDyCtt82uAfK1tToDcaJsXgGzWNidA/nVtcwLkS23zChDda5tXgLwwkSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnr/eV/oG1OgHytbX5N29wActI2N4D8mra5AWSrtnkFyEnbfK1tXgByo21OgHytbV4A8krbfA3ISdu8AuQVIL9mIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWu8vP6ptXgFyA8gLbXOjbV5pmy+1zZeA3GibEyCvADlpmxtAXmmbL7XNDSAvtM0NICdtcwPISdu8AuSVtlHSNq8AOWmbG0BemEiSpPUmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9f7yUNt8DciX2uYEyC9qm18E5KRtbgB5BcgLQG60zb+ubX4NkBttcwLklbb517XNrwFyo21+zUSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrRe+U/0P9E2J0BeaZtXgJy0zQ0gJ23zCpBf1DYnQL7WNl8C8krbvALkpG1uANmqbU6AfKltfhGQL00kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0np/eahtlAB5pW1eAfJK25wAeQXIjbZ5pW1OgJy0zdfa5gTIK0D+dW3zStv8GiBfa5sTIL8IyEnb3ADywkSSJK03kSRJ600kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeX/4HgGzVNq8A2QrISdu8AuQGkF8D5EbbvALkS23zCpB/HRAlQH4NkK0mkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9cp/8kjb3ABy0jZfA3LSNidAbrTNLwKyVdvo3wfka23zJSAnbXMDyCttsxWQf9lEkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK33F/00IDfa5pW2+RKQLwG50TYnQL7UNr8IyCtt80rbnAD517XNl4DcaJsTICdtc6NtfhGQFyaSJGm9iSRJWm8iSZLWm0iSpPUmkiRpvYkkSVpvIkmS1ptIkqT1/qL/GSCvADlpm1eAnLTNjbY5AXIDyEnbfKltbgA5AXKjbU6A3GibV9rmhba5AeQXATlpmxMgr7TNDSAnbXMDyK8BcqNtfs1EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnrTSRJ0noTSZK03kSSJK33lx8FRP9/AHLSNq8A+UVtcwLkBpCTtvkakF/TNjeAnLTNjbY5AXLSNr8IyC8CctI2W00kSdJ6E0mStN5EkiStN5EkSetNJEnSehNJkrTeRJIkrTeRJEnr/eV/oG10p22+BuQFIF8D8krbnAA5AXKjbf51bbNV27wC5KRtflHbnAC50Ta/BsgrbfOliSRJWm8iSZLWm0iSpPUmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJElar/wnkiRptYkkSVpvIkmS1ptIkqT1JpIkab2JJElabyJJktabSJKk9SaSJGm9iSRJWm8iSZLWm0iSpPUmkiRpvYkkSVpvIkmS1ptIkqT1JpIkab2JJEla7/8ADceVKowWP0YAAAAASUVORK5CYII=",
+      "banner": "http://localhost:5000/uploads/1779061723705-399696c9-d982-4864-a797-703b2f46cb62.png",
+      "welcomeTitle": "Welcome to vhy",
+      "welcomeMessage": "knjk"
+    },
+    {
+      "_id": "54c44436-adf7-488f-a501-b2336abd39d0",
+      "owner": "08cb55c1-1a8c-42cf-a287-23de7ca60f3d",
+      "name": "Welcome Hotel",
+      "description": "",
+      "address": "Main Road",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": "751001",
+      "phone": "9938209630",
+      "whatsapp": "",
+      "cuisines": [],
+      "categories": [],
+      "rating": 0,
+      "totalOrders": 0,
+      "totalRevenue": 0,
+      "subscriptionPlan": "free",
+      "isActive": true,
+      "createdAt": "2026-05-17T23:45:53.385Z",
+      "updatedAt": "2026-05-17T23:45:53.385Z",
+      "qrCode": "data:image/png;base64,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"
+    },
+    {
+      "_id": "a33e7311-0935-4303-b0b6-1f10c8405d16",
+      "owner": "01e7b491-7b18-4cba-a84d-1916704d2220",
+      "name": "Welcome Hotel",
+      "description": "",
+      "logo": "",
+      "banner": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "welcomeTitle": "Welcome to our hotel",
+      "welcomeMessage": "Scan, relax, and order your favorites.",
+      "address": "Main Road",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": "751001",
+      "phone": "9938209630",
+      "whatsapp": "",
+      "cuisines": [],
+      "categories": [],
+      "rating": 0,
+      "totalOrders": 0,
+      "totalRevenue": 0,
+      "subscriptionPlan": "free",
+      "isActive": true,
+      "createdAt": "2026-05-17T23:46:31.727Z",
+      "updatedAt": "2026-05-17T23:46:31.819Z",
+      "qrCode": "data:image/png;base64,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"
+    }
+  ],
+  "dishes": [
+    {
+      "_id": "68451d79-93ec-4d3d-9f7c-3077a02ec154",
+      "restaurant": "bb9ea919-0f9b-4604-bfd4-2f9f7a92ccea",
+      "name": "Video Paneer Tikka",
+      "description": "Fresh smoky paneer starter",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "thumbnail": "",
+      "price": 199,
+      "offerPrice": 149,
+      "category": "Starters",
+      "preparationTime": 15,
+      "isVeg": true,
+      "spiceLevel": "medium",
+      "tags": [
+        "recommended",
+        "veg"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T13:18:14.254Z",
+      "updatedAt": "2026-05-17T13:18:14.254Z"
+    },
+    {
+      "_id": "f267ba20-0d76-4bd6-bdcf-0439f31f446b",
+      "restaurant": "00e7e338-1e7d-4eaa-8621-b4ae12a37284",
+      "name": "dd",
+      "description": "hgyh",
+      "video": "http://localhost:5000/uploads/1779027238095-6db2eec1-0404-4d1c-9ff7-3a5914eb628f.mp4",
+      "thumbnail": "nv",
+      "price": 44,
+      "offerPrice": 2,
+      "category": "Main Course",
+      "preparationTime": 15,
+      "isVeg": true,
+      "spiceLevel": "medium",
+      "tags": [
+        "recommended"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T14:13:58.283Z",
+      "updatedAt": "2026-05-17T14:13:58.283Z"
+    },
+    {
+      "_id": "06c935e7-4ea6-4d33-a035-a763fcd4474d",
+      "restaurant": "00e7e338-1e7d-4eaa-8621-b4ae12a37284",
+      "name": "dsfcds",
+      "description": "",
+      "video": "",
+      "thumbnail": "",
+      "price": 12,
+      "offerPrice": 21,
+      "category": "Main Course",
+      "preparationTime": 15,
+      "isVeg": true,
+      "spiceLevel": "medium",
+      "tags": [
+        "recommended"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T14:14:33.575Z",
+      "updatedAt": "2026-05-17T14:14:33.576Z"
+    },
+    {
+      "_id": "c7e444d2-ac1a-48e6-be5c-23967d5ced8d",
+      "restaurant": "00e7e338-1e7d-4eaa-8621-b4ae12a37284",
+      "name": "food",
+      "description": "",
+      "video": "",
+      "thumbnail": "http://localhost:5000/uploads/1779027717323-4267daa2-0617-428c-a099-f59a1227f47f.jpg",
+      "price": 23,
+      "offerPrice": 34,
+      "category": "Main Course",
+      "preparationTime": 15,
+      "isVeg": true,
+      "spiceLevel": "medium",
+      "tags": [
+        "recommended"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T14:21:57.350Z",
+      "updatedAt": "2026-05-17T14:21:57.350Z"
+    },
+    {
+      "_id": "ca268ff9-40ca-4c39-a744-bc8a7e416a5c",
+      "restaurant": "00e7e338-1e7d-4eaa-8621-b4ae12a37284",
+      "name": "vb",
+      "description": "dvd",
+      "video": "http://localhost:5000/uploads/1779027787015-aa39869e-848b-4c1a-bb6a-45be0a19e6d3.mp4",
+      "thumbnail": "dfd",
+      "price": 12,
+      "offerPrice": 2,
+      "category": "Main Course",
+      "preparationTime": 15,
+      "isVeg": true,
+      "spiceLevel": "medium",
+      "tags": [
+        "recommended"
+      ],
+      "isActive": true,
+      "createdAt": "2026-05-17T14:23:07.214Z",
+      "updatedAt": "2026-05-17T14:23:07.214Z"
+    }
+  ]
+}

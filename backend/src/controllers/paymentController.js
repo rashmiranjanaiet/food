@@ -5,10 +5,16 @@ import Razorpay from 'razorpay';
 import { asyncHandler, AppError } from '../middleware/errorHandler.js';
 import crypto from 'crypto';
 
-const razorpay = new Razorpay({
-  key_id: process.env.RAZORPAY_KEY_ID,
-  key_secret: process.env.RAZORPAY_KEY_SECRET,
-});
+const getRazorpayClient = () => {
+  if (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET) {
+    throw new AppError('Razorpay keys are not configured', 503);
+  }
+
+  return new Razorpay({
+    key_id: process.env.RAZORPAY_KEY_ID,
+    key_secret: process.env.RAZORPAY_KEY_SECRET,
+  });
+};
 
 export const createRazorpayOrder = asyncHandler(async (req, res) => {
   const { orderId, amount, restaurantId } = req.body;
@@ -24,6 +30,7 @@ export const createRazorpayOrder = asyncHandler(async (req, res) => {
   }
 
   // Create Razorpay order
+  const razorpay = getRazorpayClient();
   const razorpayOrder = await razorpay.orders.create({
     amount: Math.round(amount * 100), // Convert to paise
     currency: 'INR',
@@ -62,6 +69,10 @@ export const verifyRazorpayPayment = asyncHandler(async (req, res) => {
 
   if (!razorpayOrderId || !razorpayPaymentId || !razorpaySignature) {
     throw new AppError('Please provide payment details', 400);
+  }
+
+  if (!process.env.RAZORPAY_KEY_SECRET) {
+    throw new AppError('Razorpay keys are not configured', 503);
   }
 
   // Verify signature

@@ -15,6 +15,8 @@ const restaurantSchema = new mongoose.Schema(
     description: String,
     logo: String,
     banner: String,
+    welcomeTitle: String,
+    welcomeMessage: String,
     address: {
       type: String,
       required: [true, 'Please provide address'],

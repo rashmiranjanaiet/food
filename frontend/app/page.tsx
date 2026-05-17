@@ -78,8 +78,22 @@ export default function Home() {
         </motion.div>
       </section>
 
+      <section id="demo" className="border-y bg-white py-16">
+        <div className="container grid items-center gap-8 md:grid-cols-[0.8fr_1.2fr]">
+          <div className="mx-auto flex h-56 w-56 items-center justify-center rounded-lg border-8 border-gray-950 bg-white shadow-elevated">
+            <QrCode className="h-28 w-28 text-gray-950" />
+          </div>
+          <div>
+            <h2 className="text-3xl font-bold">Scan, watch, order</h2>
+            <p className="mt-4 text-gray-600">
+              Guests scan a table QR, browse video dishes, add items to cart, enter table notes, and place an order without waiting for a printed menu.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Features Section */}
-      <section className="container mx-auto px-4 py-20">
+      <section id="features" className="container mx-auto px-4 py-20">
         <motion.div
           className="space-y-16"
           initial="initial"
@@ -142,7 +156,7 @@ export default function Home() {
       </section>
 
       {/* Pricing Section */}
-      <section className="container mx-auto px-4 py-20">
+      <section id="pricing" className="container mx-auto px-4 py-20">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold">Simple, Transparent Pricing</h2>
           <p className="mt-4 text-xl text-gray-600">Choose the perfect plan for your business</p>

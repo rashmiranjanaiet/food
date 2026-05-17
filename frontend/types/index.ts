@@ -26,6 +26,8 @@ export interface Restaurant {
   name: string;
   logo?: string;
   banner?: string;
+  welcomeTitle?: string;
+  welcomeMessage?: string;
   description?: string;
   address: string;
   city: string;

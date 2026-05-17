@@ -188,7 +188,8 @@ class ApiClient {
       // Request made but no response
       return {
         success: false,
-        message: 'No response from server',
+        message:
+          'Backend API is not running or is blocked. Start the backend on http://localhost:5000 and check MongoDB settings.',
         error: 'Network error',
         statusCode: 0,
       };
@@ -208,7 +209,7 @@ export const apiClient = new ApiClient();
 
 // Specific API endpoints
 export const authApi = {
-  signup: (data: any) => apiClient.post('/auth/signup', data),
+  signup: <T = unknown>(data: any) => apiClient.post<T>('/auth/signup', data),
   login: <T = unknown>(data: any) => apiClient.post<T>('/auth/login', data),
   logout: () => apiClient.post('/auth/logout'),
   getMe: () => apiClient.get('/auth/me'),
@@ -232,12 +233,17 @@ export const restaurantApi = {
 export const dishApi = {
   create: (data: any) => apiClient.post('/dishes', data),
   getByRestaurant: (restaurantId: string, params?: any) =>
-    apiClient.get(`/dishes/restaurant/${restaurantId}`, { params }),
+    apiClient.get('/dishes', { params: { ...params, restaurantId } }),
   getById: (id: string) => apiClient.get(`/dishes/${id}`),
   update: (id: string, data: any) => apiClient.put(`/dishes/${id}`, data),
   delete: (id: string) => apiClient.delete(`/dishes/${id}`),
   search: (query: string, restaurantId: string) =>
     apiClient.get('/dishes/search', { params: { q: query, restaurant: restaurantId } }),
+};
+
+export const uploadApi = {
+  menuVideo: (formData: FormData) =>
+    apiClient.upload<{ videoUrl?: string; thumbnailUrl?: string }>('/uploads/menu-video', formData),
 };
 
 export const orderApi = {

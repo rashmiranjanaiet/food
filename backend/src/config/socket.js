@@ -1,14 +1,17 @@
 import { Server } from 'socket.io';
-import dotenv from 'dotenv';
-
-dotenv.config();
+import './env.js';
 
 let io;
 
 export const initializeSocket = (server) => {
+  const allowedOrigins = (process.env.FRONTEND_URL || 'http://localhost:3000,http://127.0.0.1:3000')
+    .split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean);
+
   io = new Server(server, {
     cors: {
-      origin: process.env.FRONTEND_URL || 'http://localhost:3000',
+      origin: allowedOrigins,
       methods: ['GET', 'POST'],
       credentials: true,
     },

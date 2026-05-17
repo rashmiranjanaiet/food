@@ -8,21 +8,21 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t bg-gray-50 mt-20">
+    <footer className="mt-20 border-t bg-gray-50">
       <div className="container mx-auto px-4 py-12">
         <div className="grid gap-8 md:grid-cols-4">
-          {/* Brand */}
           <div className="space-y-4">
             <h3 className="text-2xl font-bold gradient-text">MenuQR</h3>
             <p className="text-sm text-gray-600">
-              Digital video menu & QR ordering platform for restaurants, hotels, cafes, and bakeries.
+              Digital video menu and QR ordering platform for restaurants, hotels, cafes, and bakeries.
             </p>
             <div className="flex gap-4">
               {[MessageCircle, Send, BriefcaseBusiness, Camera].map((Icon, index) => (
                 <a
                   key={index}
                   href="#"
-                  className="text-gray-400 hover:text-primary transition-colors"
+                  className="text-gray-400 transition-colors hover:text-primary"
+                  aria-label="Social link"
                 >
                   <Icon className="h-5 w-5" />
                 </a>
@@ -30,61 +30,58 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Product */}
           <div className="space-y-4">
             <h4 className="font-bold">Product</h4>
             <ul className="space-y-2 text-sm text-gray-600">
               <li>
-                <Link href="/" className="hover:text-primary transition-colors">
+                <Link href="/#features" className="transition-colors hover:text-primary">
                   Features
                 </Link>
               </li>
               <li>
-                <Link href="/pricing" className="hover:text-primary transition-colors">
+                <Link href="/pricing" className="transition-colors hover:text-primary">
                   Pricing
                 </Link>
               </li>
               <li>
-                <Link href="#" className="hover:text-primary transition-colors">
-                  Security
+                <Link href="/dashboard" className="transition-colors hover:text-primary">
+                  Dashboard
                 </Link>
               </li>
               <li>
-                <Link href="#" className="hover:text-primary transition-colors">
-                  Status
+                <Link href="/menu/demo-cafe" className="transition-colors hover:text-primary">
+                  Customer menu
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Company */}
           <div className="space-y-4">
             <h4 className="font-bold">Company</h4>
             <ul className="space-y-2 text-sm text-gray-600">
               <li>
-                <Link href="/about" className="hover:text-primary transition-colors">
+                <Link href="/about" className="transition-colors hover:text-primary">
                   About
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="hover:text-primary transition-colors">
-                  Blog
+                <Link href="/admin" className="transition-colors hover:text-primary">
+                  Admin
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-primary transition-colors">
+                <Link href="/contact" className="transition-colors hover:text-primary">
                   Contact
                 </Link>
               </li>
               <li>
-                <Link href="#" className="hover:text-primary transition-colors">
-                  Careers
+                <Link href="/orders" className="transition-colors hover:text-primary">
+                  Orders
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Contact */}
           <div className="space-y-4">
             <h4 className="font-bold">Contact</h4>
             <ul className="space-y-3 text-sm text-gray-600">
@@ -101,26 +98,25 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-start gap-2">
-                <MapPin className="h-4 w-4 mt-0.5" />
+                <MapPin className="mt-0.5 h-4 w-4" />
                 <span>Mumbai, India</span>
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Bottom */}
-        <div className="mt-12 border-t pt-8 flex flex-col gap-4 sm:flex-row sm:justify-between">
+        <div className="mt-12 flex flex-col gap-4 border-t pt-8 sm:flex-row sm:justify-between">
           <p className="text-sm text-gray-600">
-            © {currentYear} MenuQR. All rights reserved.
+            Copyright {currentYear} MenuQR. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-gray-600">
-            <Link href="#" className="hover:text-primary transition-colors">
+            <Link href="#" className="transition-colors hover:text-primary">
               Privacy Policy
             </Link>
-            <Link href="#" className="hover:text-primary transition-colors">
+            <Link href="#" className="transition-colors hover:text-primary">
               Terms of Service
             </Link>
-            <Link href="#" className="hover:text-primary transition-colors">
+            <Link href="#" className="transition-colors hover:text-primary">
               Cookie Policy
             </Link>
           </div>
