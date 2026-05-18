@@ -20,12 +20,6 @@ services:
         generateValue: true
       - key: FRONTEND_URL
         sync: false
-      - key: CLOUDINARY_NAME
-        sync: false
-      - key: CLOUDINARY_API_KEY
-        sync: false
-      - key: CLOUDINARY_API_SECRET
-        sync: false
 
   - type: web
     name: menuqr-frontend
@@ -40,6 +34,4 @@ services:
       - key: NEXT_PUBLIC_API_URL
         sync: false
       - key: NEXT_PUBLIC_APP_URL
-        sync: false
-      - key: NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME
         sync: false
