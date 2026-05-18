@@ -2,7 +2,14 @@ import axios, { AxiosInstance, AxiosError, AxiosResponse } from 'axios';
 import { ApiResponse } from '@/types';
 import Cookies from 'js-cookie';
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+function normalizeApiUrl(url?: string): string {
+  const fallback = 'http://localhost:5000/api';
+  const value = (url || fallback).trim().replace(/\/+$/, '');
+
+  return value.endsWith('/api') ? value : `${value}/api`;
+}
+
+const API_BASE_URL = normalizeApiUrl(process.env.NEXT_PUBLIC_API_URL);
 
 class ApiClient {
   private client: AxiosInstance;

@@ -190,14 +190,18 @@ export function downloadFile(
  * Get base URL
  */
 export function getBaseUrl(): string {
-  return process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000';
+  return (process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000').replace(/\/+$/, '');
 }
 
 /**
  * Get API URL
  */
 export function getApiUrl(): string {
-  return process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+  const value = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api')
+    .trim()
+    .replace(/\/+$/, '');
+
+  return value.endsWith('/api') ? value : `${value}/api`;
 }
 
 /**
